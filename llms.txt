@@ -1,0 +1,18 @@
+# Field Day
+
+> Free learning games for children aged 3 to 13. Short 10-question quiz rounds in numbers, words, science, geography, patterns, animals, shapes, time and money. No ads and no sign-up.
+
+Field Day is a single-page website. A child picks one of five levels (Pre-K, Kindergarten to Grade 1, Grades 2-3, Grades 4-5, Grades 6-8), then plays quiz rounds that get harder with the level. Rounds mix different question types, and recent questions are not repeated straight away.
+
+## Key facts
+- Cost: free, no ads, no account needed
+- Ages: 3 to 13, in five levels
+- Games: Numbers, Words, Science, World, Patterns, Animals, Colors and Shapes, Time and Money, Word Fun, Odd One Out, Memory Match, plus a daily mixed challenge
+- Extras: stars, a growing pet, a sticker book, optional speed mode, read-aloud for younger children, optional nickname leaderboard
+- Privacy: progress is stored in the browser; the leaderboard stores only a nickname and a star count
+- Works on: any modern browser on phones, tablets and computers
+- Last updated: December 2026
+
+## Pages
+- [Play Field Day](https://YOUR-SITE.netlify.app/): the games
+- [About, levels and FAQ](https://YOUR-SITE.netlify.app/#about): what each game covers and answers to common questions

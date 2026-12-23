@@ -1,0 +1,29 @@
+{
+  "name": "Field Day: Free Learning Games for Kids",
+  "short_name": "Field Day",
+  "description": "Free learning games for kids aged 3 to 13.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3ead4",
+  "theme_color": "#f3ead4",
+  "categories": [
+    "education",
+    "kids"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

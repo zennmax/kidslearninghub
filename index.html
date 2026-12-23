@@ -7,6 +7,10 @@
 <meta name="claude:search" content="Field Day is a learning-games website for children aged 3 to 13. Kids pick their age, then play 10-question rounds in numbers, words, science, world, patterns, animals, shapes, time and money, rhymes and odd-one-out, plus a memory game. They earn stars, grow a pet and can add a nickname to a leaderboard. It looks like a hand-drawn notebook, similar to a school activity book.">
 <meta name="description" content="Free learning games for kids aged 3 to 13. Play 10-question rounds in numbers, words, science, geography, patterns, animals, shapes, time and money. No ads, no sign-up.">
 <meta name="theme-color" content="#f3ead4">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Field Day">
 <link rel="canonical" href="https://YOUR-SITE.netlify.app/">
 <link rel="alternate" hreflang="en" href="https://YOUR-SITE.netlify.app/">
 <link rel="alternate" hreflang="x-default" href="https://YOUR-SITE.netlify.app/">
@@ -522,5 +526,6 @@ function route(n=location.hash.slice(1)){
 window.addEventListener("hashchange",()=>route());
 const sl=()=>$("#mute").textContent=muted?"Sound off":"Sound on";hud();sl();$("#mute").onclick=()=>{muted=!muted;sl();try{localStorage.setItem("pl-mute",muted?"1":"0")}catch(e){}if(!muted)sfx.ok()};route();
 </script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script>
 </body>
 </html>
